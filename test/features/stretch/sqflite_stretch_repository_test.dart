@@ -22,11 +22,17 @@ void main() {
       name: '목 옆 늘리기',
       bodyPart: '목',
       posture: '앉아서',
+      difficulty: 'gentle',
+      defaultDurationSeconds: 20,
       minDurationSeconds: 10,
       maxDurationSeconds: 30,
       instructions: '등을 세우고 고개를 천천히 옆으로 기울입니다.',
       safetyNote: '통증이나 저림이 느껴지면 즉시 중단하세요.',
+      accessibilityLabel: '앉아서 목을 천천히 옆으로 기울입니다.',
+      contraindications: ['급성 목 통증'],
       assetPath: 'assets/lottie/stretch_neck_01.json',
+      licenseId: 'project-owned',
+      source: 'generated-in-repository',
     );
     await repository.saveExercise(exercise);
 

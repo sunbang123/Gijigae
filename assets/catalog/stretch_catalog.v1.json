@@ -1,0 +1,494 @@
+{
+  "catalogId": "gijigae-core",
+  "schemaVersion": 1,
+  "generatedBy": "tool/generate_stretch_catalog.dart",
+  "licenseId": "project-owned",
+  "source": "generated-in-repository",
+  "exercises": [
+    {
+      "id": "stretch_neck_chin_tuck",
+      "name": "턱 당기기",
+      "bodyPart": "목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "등을 세우고 시선은 정면에 둔 채 턱을 수평으로 부드럽게 뒤로 당깁니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 턱을 수평으로 천천히 뒤로 당겼다가 돌아옵니다.",
+      "contraindications": [
+        "최근 목 수술 또는 급성 목 외상",
+        "동작 중 팔 저림이나 심한 두통"
+      ],
+      "assetPath": "assets/lottie/stretch_neck_chin_tuck.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_neck_side_left",
+      "name": "왼쪽 목 옆 늘리기",
+      "bodyPart": "목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "왼쪽 귀를 왼쪽 어깨 쪽으로 천천히 기울이고 어깨는 내린 상태를 유지합니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 고개를 왼쪽으로 천천히 기울였다가 가운데로 돌아옵니다.",
+      "contraindications": [
+        "급성 목 통증 또는 경추 손상",
+        "어지럼이나 팔 저림"
+      ],
+      "assetPath": "assets/lottie/stretch_neck_side_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_neck_side_right",
+      "name": "오른쪽 목 옆 늘리기",
+      "bodyPart": "목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "오른쪽 귀를 오른쪽 어깨 쪽으로 천천히 기울이고 어깨는 내린 상태를 유지합니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 고개를 오른쪽으로 천천히 기울였다가 가운데로 돌아옵니다.",
+      "contraindications": [
+        "급성 목 통증 또는 경추 손상",
+        "어지럼이나 팔 저림"
+      ],
+      "assetPath": "assets/lottie/stretch_neck_side_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_neck_turn",
+      "name": "목 좌우 돌리기",
+      "bodyPart": "목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "턱의 높이를 유지하며 통증 없는 범위에서 고개를 좌우로 천천히 돌립니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 고개를 왼쪽과 오른쪽으로 천천히 돌립니다.",
+      "contraindications": [
+        "급성 목 통증 또는 경추 손상",
+        "회전 시 어지럼이나 시야 이상"
+      ],
+      "assetPath": "assets/lottie/stretch_neck_turn.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_shoulder_roll",
+      "name": "어깨 돌리기",
+      "bodyPart": "어깨",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "양쪽 어깨를 귀 쪽으로 올린 뒤 뒤쪽과 아래쪽으로 천천히 원을 그립니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 양쪽 어깨로 천천히 뒤쪽 원을 그립니다.",
+      "contraindications": [
+        "최근 어깨 수술 또는 탈구",
+        "팔을 움직일 때 날카로운 통증"
+      ],
+      "assetPath": "assets/lottie/stretch_shoulder_roll.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_shoulder_cross_left",
+      "name": "왼팔 가슴 앞으로 당기기",
+      "bodyPart": "어깨",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "왼팔을 가슴 앞으로 보내고 오른팔로 팔꿈치 위쪽을 가볍게 받쳐 몸 쪽으로 당깁니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 왼팔을 가슴 앞을 가로질러 부드럽게 당깁니다.",
+      "contraindications": [
+        "왼쪽 어깨 급성 손상 또는 탈구",
+        "팔의 감각 저하"
+      ],
+      "assetPath": "assets/lottie/stretch_shoulder_cross_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_shoulder_cross_right",
+      "name": "오른팔 가슴 앞으로 당기기",
+      "bodyPart": "어깨",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "오른팔을 가슴 앞으로 보내고 왼팔로 팔꿈치 위쪽을 가볍게 받쳐 몸 쪽으로 당깁니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 오른팔을 가슴 앞을 가로질러 부드럽게 당깁니다.",
+      "contraindications": [
+        "오른쪽 어깨 급성 손상 또는 탈구",
+        "팔의 감각 저하"
+      ],
+      "assetPath": "assets/lottie/stretch_shoulder_cross_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_chest_open_seated",
+      "name": "앉아서 가슴 열기",
+      "bodyPart": "어깨",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "등을 세우고 양팔을 옆으로 열어 손바닥이 앞을 향하게 한 뒤 날개뼈를 가볍게 모읍니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 양팔을 옆으로 열어 가슴 앞쪽을 부드럽게 폅니다.",
+      "contraindications": [
+        "급성 어깨 또는 가슴 통증",
+        "최근 흉부 수술"
+      ],
+      "assetPath": "assets/lottie/stretch_chest_open_seated.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_upper_back_reach",
+      "name": "등 위쪽 밀어내기",
+      "bodyPart": "등",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "두 손을 앞으로 뻗고 등을 살짝 둥글게 하며 날개뼈 사이를 부드럽게 넓힙니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 두 팔을 앞으로 뻗고 등 위쪽을 부드럽게 둥글게 만듭니다.",
+      "contraindications": [
+        "급성 등 통증 또는 척추 손상",
+        "팔을 뻗을 때 저림"
+      ],
+      "assetPath": "assets/lottie/stretch_upper_back_reach.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_thoracic_twist_left",
+      "name": "앉아서 왼쪽 등 돌리기",
+      "bodyPart": "등",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "골반은 정면에 두고 가슴과 어깨를 왼쪽으로 천천히 돌립니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 골반은 고정하고 상체만 왼쪽으로 천천히 돌립니다.",
+      "contraindications": [
+        "급성 허리 또는 등 통증",
+        "최근 척추 수술",
+        "회전 시 방사통"
+      ],
+      "assetPath": "assets/lottie/stretch_thoracic_twist_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_thoracic_twist_right",
+      "name": "앉아서 오른쪽 등 돌리기",
+      "bodyPart": "등",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "골반은 정면에 두고 가슴과 어깨를 오른쪽으로 천천히 돌립니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 골반은 고정하고 상체만 오른쪽으로 천천히 돌립니다.",
+      "contraindications": [
+        "급성 허리 또는 등 통증",
+        "최근 척추 수술",
+        "회전 시 방사통"
+      ],
+      "assetPath": "assets/lottie/stretch_thoracic_twist_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_side_bend_left",
+      "name": "서서 왼쪽 옆구리 늘리기",
+      "bodyPart": "허리",
+      "posture": "standing",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "발을 안정적으로 두고 오른팔을 머리 위로 올린 뒤 상체를 왼쪽으로 조금 기울입니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "선 자세에서 오른팔을 위로 올리고 상체를 왼쪽으로 천천히 기울입니다.",
+      "contraindications": [
+        "급성 허리 통증",
+        "균형 장애 또는 어지럼",
+        "최근 척추 수술"
+      ],
+      "assetPath": "assets/lottie/stretch_side_bend_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_side_bend_right",
+      "name": "서서 오른쪽 옆구리 늘리기",
+      "bodyPart": "허리",
+      "posture": "standing",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "발을 안정적으로 두고 왼팔을 머리 위로 올린 뒤 상체를 오른쪽으로 조금 기울입니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "선 자세에서 왼팔을 위로 올리고 상체를 오른쪽으로 천천히 기울입니다.",
+      "contraindications": [
+        "급성 허리 통증",
+        "균형 장애 또는 어지럼",
+        "최근 척추 수술"
+      ],
+      "assetPath": "assets/lottie/stretch_side_bend_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_forward_reach_seated",
+      "name": "앉아서 앞으로 뻗기",
+      "bodyPart": "등",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "발을 바닥에 두고 두 팔을 앞으로 뻗으며 엉덩이는 의자에 둔 채 등을 편안하게 늘립니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 두 팔을 앞으로 뻗고 등을 천천히 늘립니다.",
+      "contraindications": [
+        "급성 허리 또는 등 통증",
+        "어지럼",
+        "앞으로 숙일 때 방사통"
+      ],
+      "assetPath": "assets/lottie/stretch_forward_reach_seated.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_figure_four_left",
+      "name": "앉아서 왼쪽 엉덩이 늘리기",
+      "bodyPart": "엉덩이",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "왼쪽 발목을 오른쪽 허벅지 위에 올리고 등을 편 채 상체를 조금 앞으로 기울입니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 왼쪽 발목을 반대쪽 허벅지에 올리고 천천히 앞으로 기울입니다.",
+      "contraindications": [
+        "최근 왼쪽 고관절 또는 무릎 수술",
+        "고관절 또는 무릎의 날카로운 통증"
+      ],
+      "assetPath": "assets/lottie/stretch_figure_four_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_figure_four_right",
+      "name": "앉아서 오른쪽 엉덩이 늘리기",
+      "bodyPart": "엉덩이",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "오른쪽 발목을 왼쪽 허벅지 위에 올리고 등을 편 채 상체를 조금 앞으로 기울입니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 오른쪽 발목을 반대쪽 허벅지에 올리고 천천히 앞으로 기울입니다.",
+      "contraindications": [
+        "최근 오른쪽 고관절 또는 무릎 수술",
+        "고관절 또는 무릎의 날카로운 통증"
+      ],
+      "assetPath": "assets/lottie/stretch_figure_four_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_wrist_flexor_left",
+      "name": "왼쪽 손목 안쪽 늘리기",
+      "bodyPart": "손목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "왼팔을 앞으로 뻗고 손바닥을 위로 향한 뒤 오른손으로 손가락을 아래쪽으로 가볍게 당깁니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "왼팔을 앞으로 뻗고 반대손으로 왼손 손가락을 아래로 부드럽게 당깁니다.",
+      "contraindications": [
+        "최근 왼쪽 손목 골절 또는 수술",
+        "손가락 저림 또는 감각 저하"
+      ],
+      "assetPath": "assets/lottie/stretch_wrist_flexor_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_wrist_flexor_right",
+      "name": "오른쪽 손목 안쪽 늘리기",
+      "bodyPart": "손목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "오른팔을 앞으로 뻗고 손바닥을 위로 향한 뒤 왼손으로 손가락을 아래쪽으로 가볍게 당깁니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "오른팔을 앞으로 뻗고 반대손으로 오른손 손가락을 아래로 부드럽게 당깁니다.",
+      "contraindications": [
+        "최근 오른쪽 손목 골절 또는 수술",
+        "손가락 저림 또는 감각 저하"
+      ],
+      "assetPath": "assets/lottie/stretch_wrist_flexor_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_wrist_extensor_left",
+      "name": "왼쪽 손목 바깥쪽 늘리기",
+      "bodyPart": "손목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "왼팔을 앞으로 뻗고 손바닥을 아래로 향한 뒤 오른손으로 손등을 몸 쪽으로 가볍게 당깁니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "왼팔을 앞으로 뻗고 반대손으로 왼손 손등을 몸 쪽으로 부드럽게 당깁니다.",
+      "contraindications": [
+        "최근 왼쪽 손목 골절 또는 수술",
+        "손가락 저림 또는 감각 저하"
+      ],
+      "assetPath": "assets/lottie/stretch_wrist_extensor_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_wrist_extensor_right",
+      "name": "오른쪽 손목 바깥쪽 늘리기",
+      "bodyPart": "손목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "오른팔을 앞으로 뻗고 손바닥을 아래로 향한 뒤 왼손으로 손등을 몸 쪽으로 가볍게 당깁니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "오른팔을 앞으로 뻗고 반대손으로 오른손 손등을 몸 쪽으로 부드럽게 당깁니다.",
+      "contraindications": [
+        "최근 오른쪽 손목 골절 또는 수술",
+        "손가락 저림 또는 감각 저하"
+      ],
+      "assetPath": "assets/lottie/stretch_wrist_extensor_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_overhead_reach",
+      "name": "전신 위로 뻗기",
+      "bodyPart": "전신",
+      "posture": "standing",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "발을 안정적으로 두고 양팔을 머리 위로 천천히 올리며 몸통을 길게 늘립니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "선 자세에서 양팔을 머리 위로 천천히 올려 전신을 길게 늘립니다.",
+      "contraindications": [
+        "어깨를 머리 위로 올릴 때 통증",
+        "균형 장애 또는 어지럼"
+      ],
+      "assetPath": "assets/lottie/stretch_overhead_reach.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_calf_wall_left",
+      "name": "왼쪽 종아리 늘리기",
+      "bodyPart": "종아리",
+      "posture": "standing",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "벽을 짚고 왼발을 뒤로 보내 뒤꿈치를 바닥에 둔 채 앞쪽 무릎을 조금 굽힙니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "벽을 짚은 선 자세에서 왼발을 뒤로 보내 뒤꿈치를 바닥 쪽으로 누릅니다.",
+      "contraindications": [
+        "최근 왼쪽 발목 또는 아킬레스건 손상",
+        "서 있기 어려운 균형 장애"
+      ],
+      "assetPath": "assets/lottie/stretch_calf_wall_left.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_calf_wall_right",
+      "name": "오른쪽 종아리 늘리기",
+      "bodyPart": "종아리",
+      "posture": "standing",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "벽을 짚고 오른발을 뒤로 보내 뒤꿈치를 바닥에 둔 채 앞쪽 무릎을 조금 굽힙니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "벽을 짚은 선 자세에서 오른발을 뒤로 보내 뒤꿈치를 바닥 쪽으로 누릅니다.",
+      "contraindications": [
+        "최근 오른쪽 발목 또는 아킬레스건 손상",
+        "서 있기 어려운 균형 장애"
+      ],
+      "assetPath": "assets/lottie/stretch_calf_wall_right.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    },
+    {
+      "id": "stretch_ankle_circle_seated",
+      "name": "앉아서 발목 돌리기",
+      "bodyPart": "발목",
+      "posture": "seated",
+      "difficulty": "gentle",
+      "defaultDurationSeconds": 20,
+      "minDurationSeconds": 10,
+      "maxDurationSeconds": 30,
+      "instructions": "의자에 안정적으로 앉아 한쪽 발을 살짝 들고 발목으로 작은 원을 천천히 그린 뒤 반대쪽도 반복합니다.",
+      "safetyNote": "편안한 범위에서 천천히 움직이고 통증, 저림, 어지럼이 느껴지면 즉시 중단하세요.",
+      "accessibilityLabel": "앉은 자세에서 한쪽 발을 들고 발목으로 작은 원을 그린 뒤 반대쪽을 반복합니다.",
+      "contraindications": [
+        "최근 발목 골절 또는 수술",
+        "회전 시 날카로운 통증 또는 붓기"
+      ],
+      "assetPath": "assets/lottie/stretch_ankle_circle_seated.json",
+      "licenseId": "project-owned",
+      "source": "generated-in-repository"
+    }
+  ]
+}

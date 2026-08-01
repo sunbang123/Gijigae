@@ -7,6 +7,13 @@ abstract interface class StretchRepository {
 
   Future<List<StretchExercise>> listExercises();
 
+  Future<int> catalogSeedVersion();
+
+  Future<void> replaceCatalog({
+    required int seedVersion,
+    required List<StretchExercise> exercises,
+  });
+
   Future<void> saveRoutine(StretchRoutine routine);
 
   Future<StretchRoutine?> findRoutine(String id);

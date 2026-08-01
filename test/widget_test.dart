@@ -8,6 +8,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('오늘 몸은 어떤가요?'), findsOneWidget);
+    expect(find.widgetWithText(Chip, '손목'), findsOneWidget);
+    expect(find.widgetWithText(Chip, '발목'), findsOneWidget);
 
     await tester.tap(find.widgetWithText(NavigationDestination, '탐색'));
     await tester.pumpAndSettle();

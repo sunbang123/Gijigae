@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter_riverpod: ^3.0.0
   go_router: ^16.0.0
+  lottie: ^3.5.1
   path: ^1.9.1
   shared_preferences: ^2.5.3
   sqflite: ^2.4.2
@@ -62,6 +63,9 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+  assets:
+    - assets/catalog/
+    - assets/lottie/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

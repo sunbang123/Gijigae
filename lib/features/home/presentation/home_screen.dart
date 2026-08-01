@@ -33,6 +33,8 @@ class HomeScreen extends StatelessWidget {
               Chip(label: Text('목')),
               Chip(label: Text('어깨')),
               Chip(label: Text('허리')),
+              Chip(label: Text('손목')),
+              Chip(label: Text('발목')),
               Chip(label: Text('앉아서')),
               Chip(label: Text('3분')),
             ],

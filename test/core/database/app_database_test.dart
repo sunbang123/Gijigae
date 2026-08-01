@@ -42,7 +42,7 @@ void main() {
     );
   });
 
-  test('버전 1 데이터베이스를 버전 2로 마이그레이션한다', () async {
+  test('버전 1 데이터베이스를 최신 버전으로 마이그레이션한다', () async {
     final tempDirectory = await Directory.systemTemp.createTemp(
       'gijigae_database_test_',
     );
@@ -69,10 +69,25 @@ void main() {
       'PRAGMA table_info(stretch_sessions)',
     );
 
-    expect(await migrated.getVersion(), 2);
+    expect(await migrated.getVersion(), DatabaseSchema.currentVersion);
     expect(
       columns.map((column) => column['name']),
       contains('completed_exercise_count'),
+    );
+    final exerciseColumns = await migrated.rawQuery(
+      'PRAGMA table_info(stretch_exercises)',
+    );
+    expect(
+      exerciseColumns.map((column) => column['name']),
+      containsAll({
+        'difficulty',
+        'default_duration_seconds',
+        'accessibility_label',
+        'contraindications_json',
+        'license_id',
+        'source',
+        'is_active',
+      }),
     );
   });
 }

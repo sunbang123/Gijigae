@@ -14,18 +14,69 @@ class SqfliteStretchRepository implements StretchRepository {
   @override
   Future<void> saveExercise(StretchExercise exercise) async {
     final db = await _appDatabase.instance;
-    await db.insert(
+    final values = {...exercise.toMap(), 'is_active': 1};
+    final updated = await db.update(
       'stretch_exercises',
-      exercise.toMap(),
-      conflictAlgorithm: ConflictAlgorithm.replace,
+      values,
+      where: 'id = ?',
+      whereArgs: [exercise.id],
     );
+    if (updated == 0) {
+      await db.insert('stretch_exercises', values);
+    }
   }
 
   @override
   Future<List<StretchExercise>> listExercises() async {
     final db = await _appDatabase.instance;
-    final rows = await db.query('stretch_exercises', orderBy: 'name ASC');
+    final rows = await db.query(
+      'stretch_exercises',
+      where: 'is_active = 1',
+      orderBy: 'name ASC',
+    );
     return rows.map(StretchExercise.fromMap).toList(growable: false);
+  }
+
+  @override
+  Future<int> catalogSeedVersion() async {
+    final db = await _appDatabase.instance;
+    final rows = await db.query(
+      'app_metadata',
+      columns: ['value'],
+      where: 'key = ?',
+      whereArgs: ['catalog_seed_version'],
+      limit: 1,
+    );
+    return rows.isEmpty
+        ? 0
+        : int.tryParse(rows.single['value']! as String) ?? 0;
+  }
+
+  @override
+  Future<void> replaceCatalog({
+    required int seedVersion,
+    required List<StretchExercise> exercises,
+  }) async {
+    final db = await _appDatabase.instance;
+    await db.transaction((transaction) async {
+      await transaction.update('stretch_exercises', {'is_active': 0});
+      for (final exercise in exercises) {
+        final values = {...exercise.toMap(), 'is_active': 1};
+        final updated = await transaction.update(
+          'stretch_exercises',
+          values,
+          where: 'id = ?',
+          whereArgs: [exercise.id],
+        );
+        if (updated == 0) {
+          await transaction.insert('stretch_exercises', values);
+        }
+      }
+      await transaction.insert('app_metadata', {
+        'key': 'catalog_seed_version',
+        'value': '$seedVersion',
+      }, conflictAlgorithm: ConflictAlgorithm.replace);
+    });
   }
 
   @override
