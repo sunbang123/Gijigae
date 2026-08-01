@@ -1,0 +1,47 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: gijigae-ai-proxy
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/minScale: "0"
+        autoscaling.knative.dev/maxScale: "1"
+        run.googleapis.com/cpu-throttling: "true"
+        run.googleapis.com/startup-cpu-boost: "false"
+    spec:
+      containerConcurrency: 10
+      timeoutSeconds: 30
+      containers:
+        - image: us-central1-docker.pkg.dev/PROJECT_ID/gijigae/gijigae-ai-proxy:latest
+          env:
+            - name: GEMINI_MODEL
+              value: gemini-3.5-flash-lite
+            - name: GEMINI_FREE_TIER_MODE
+              value: "true"
+            - name: GEMINI_FREE_TIER_DAILY_REQUEST_LIMIT
+              value: "100"
+            - name: GEMINI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: gijigae-gemini-api-key
+                  key: latest
+            - name: GIJIGAE_CLIENT_TOKENS
+              valueFrom:
+                secretKeyRef:
+                  name: gijigae-client-tokens
+                  key: latest
+            - name: GIJIGAE_ADMIN_TOKENS
+              valueFrom:
+                secretKeyRef:
+                  name: gijigae-admin-tokens
+                  key: latest
+            - name: ADMIN_RATE_LIMIT_MAX
+              value: "3"
+            - name: ADMIN_RATE_LIMIT_WINDOW_MS
+              value: "60000"
+          resources:
+            limits:
+              cpu: "1"
+              memory: 256Mi

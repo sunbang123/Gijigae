@@ -1,0 +1,8 @@
+.git
+.dart_tool
+.idea
+build
+coverage
+server/dist
+server/node_modules
+server/.env

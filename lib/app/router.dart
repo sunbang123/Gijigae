@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../features/admin/admin_demo_access.dart';
+import '../features/admin/presentation/admin_stretch_editor_screen.dart';
 import '../features/explore/presentation/explore_screen.dart';
 import '../features/home/presentation/home_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
@@ -46,6 +48,12 @@ final appRouter = GoRouter(
           ],
         ),
       ],
+    ),
+    GoRoute(
+      path: '/operator-demo',
+      redirect: (context, state) =>
+          AdminDemoAccess.isEnabled ? null : '/settings',
+      builder: (context, state) => AdminStretchEditorScreen.demo(),
     ),
   ],
 );

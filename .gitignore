@@ -32,6 +32,9 @@ migrate_working_dir/
 .pub/
 /build/
 /coverage/
+server/node_modules/
+server/dist/
+server/.env
 
 # Symbolication related
 app.*.symbols
